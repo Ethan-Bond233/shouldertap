@@ -12,7 +12,7 @@ def estimate_delay(mic_a, mic_b, sample_rate):
     Both inputs are 1-D arrays of the same length.
     """
     # Slide one recording past the other and find the shift where they line up
-    # best. That is cross-correlation, from Signals & Systems.
+    # best.
     mic_a = np.asarray(mic_a)
     mic_b = np.asarray(mic_b)
 

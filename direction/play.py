@@ -1,5 +1,7 @@
-import numpy as np
+import numpy as np 
 
-x = 7
-x = np.clip(x, 0, 5)
-print(x)  # prints 5
+gap = 20
+
+print(100 / 20)
+print(round(100 / 20))
+print(round(350 / gap))
