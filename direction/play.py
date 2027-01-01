@@ -1,8 +1,8 @@
-import numpy as np 
+scores = [("siren", 9), ("horn", 4), ("knock", 7)]
 
-strengths = np.array([1, 2, 9, 3])
-frequencies = np.array([0, 100, 200, 300])
+for name, score in scores:
+    print(name, score)
+    if score < 8:
+        print("under 8")
 
-spot = np.argmax(strengths)
-print(spot)
-print(frequencies[3])
+print("done")
